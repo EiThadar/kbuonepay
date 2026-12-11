@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>KBU OnePay</title>
+        <link rel="icon" href="assets/kbu-logo.jpg">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body class="out">
+        <div id="auth">
+        </div>
+        <div id="shell">
+            <aside>
+                <h2>
+                    <button class="brandhome" onclick="home()">
+                        <img class="brand-logo" src="assets/kbu-logo.jpg" alt="Kasem Bundit University">KBU OnePay</button>
+                    </h2>
+                    <small>One University. One Platform. Every Payment.</small>
+                    <div id="who" class="who">
+                    </div>
+                    <nav id="nav">
+                    </nav>
+                </aside>
+                <main>
+                    <header>
+                        <div>
+                            <small id="sub">KBU</small>
+                            <h1 id="heading">Overview</h1>
+                        </div>
+                        <div class="hbtns">
+                            <button class="secondary" id="remBtn" onclick="openNotifications()">Reminders <span id="count">
+                            </span>
+                        </button>
+                        <button class="secondary" onclick="logout()">Log out</button>
+                    </div>
+                </header>
+                <section id="notificationBar" hidden>
+                </section>
+                <div id="app">
+                </div>
+            </main>
+        </div>
+        <dialog id="modal">
+            <div id="modalContent">
+            </div>
+            <button class="secondary" onclick="modal.close()">Close</button>
+        </dialog>
+        <script src="qrcode.js">
+        </script>
+        <script src="lang.js">
+        </script>
+        <script src="script.js">
+        </script>
+    </body>
+</html>
